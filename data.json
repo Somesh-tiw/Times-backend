@@ -1,0 +1,435 @@
+{
+  "posters": [
+    {
+      "id": 1,
+      "title": "India is the 4th largest economy in the world now",
+      "image": "https://res.cloudinary.com/diuimvolk/image/upload/v1756900997/posters/xkejqzkq6z9cd8vc5iir.avif",
+      "link": ""
+    },
+    {
+      "id": 2,
+      "title": "Poster 2",
+      "image": "https://res.cloudinary.com/diuimvolk/image/upload/v1756900998/posters/mokjht5unapmvu6kumq8.webp",
+      "link": ""
+    },
+    {
+      "id": 3,
+      "title": "Poster 3",
+      "image": "https://res.cloudinary.com/diuimvolk/image/upload/v1756210466/posters/zwjj9h2d4bacspkj0zj7.jpg",
+      "link": ""
+    }
+  ],
+  "breakingNews": [
+    {
+      "id": 1761906116952,
+      "headline": "ISRO ने सफलतापूर्वक लॉन्च किया ‘गगनयान मिशन’ का परीक्षण उड़ान",
+      "shortDescription": "भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) ने मानव अंतरिक्ष मिशन ‘गगनयान’ के लिए सफल परीक्षण उड़ान पूरी की, जो भारत को अंतरिक्ष में मानव भेजने की दिशा में बड़ा कदम है।",
+      "fullDescription": "भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) ने आज इतिहास रच दिया जब उसने अपने महत्वाकांक्षी ‘गगनयान मिशन’ के लिए सफलतापूर्वक परीक्षण उड़ान पूरी की। यह मिशन भारत को उन चुनिंदा देशों की सूची में शामिल करेगा जिन्होंने अंतरिक्ष में मानव भेजे हैं।\r\n\r\nइस परीक्षण उड़ान में मानव-सुरक्षा प्रणाली, रॉकेट एबॉर्ट मैकेनिज्म, और कंट्रोल रिकवरी सिस्टम का सफल प्रदर्शन किया गया। यह उड़ान आंध्र प्रदेश के श्रीहरिकोटा स्थित सतीश धवन अंतरिक्ष केंद्र से लॉन्च की गई।\r\n\r\nISRO प्रमुख डॉ. एस. सोमनाथ ने बताया कि यह परीक्षण उड़ान गगनयान मिशन के लिए “एक निर्णायक उपलब्धि” है और आने वाले वर्ष में इसके मानवयुक्त मिशन की दिशा में एक मजबूत कदम है।\r\n\r\nगगनयान मिशन के तहत तीन भारतीय अंतरिक्ष यात्रियों को पृथ्वी की कक्षा में लगभग 400 किलोमीटर की ऊँचाई तक भेजा जाएगा, जहाँ वे वैज्ञानिक प्रयोग करेंगे और अंतरिक्ष स्थितियों का अध्ययन करेंगे।\r\n\r\nयह मिशन भारत की तकनीकी क्षमता, वैज्ञानिक दक्षता, और अंतरिक्ष क्षेत्र में आत्मनिर्भरता की दिशा में एक ऐतिहासिक छलांग मानी जा रही है।",
+      "category": "Technology",
+      "state": "Bihar",
+      "videoUrl": "",
+      "thumbnail": "https://res.cloudinary.com/diuimvolk/image/upload/v1761906116/breaking-news-thumbnails/us96klt8masmoxjypgcy.jpg",
+      "youtubeUrl": "",
+      "timestamp": "2025-10-31T10:21:56.952Z"
+    },
+    {
+      "id": 1761906002369,
+      "headline": "भारत में शुरू हुआ दुनिया का सबसे बड़ा सौर ऊर्जा पार्क",
+      "shortDescription": "गुजरात में 30,000 एकड़ में फैला दुनिया का सबसे बड़ा सौर ऊर्जा पार्क शुरू किया गया है, जो भारत की नवीकरणीय ऊर्जा क्षमता को नई ऊँचाइयों पर ले जाएगा।",
+      "fullDescription": "भारत ने स्वच्छ ऊर्जा क्षेत्र में एक और ऐतिहासिक उपलब्धि हासिल की है। प्रधानमंत्री नरेंद्र मोदी ने गुजरात के कच्छ जिले में दुनिया के सबसे बड़े सौर ऊर्जा पार्क का उद्घाटन किया। यह पार्क लगभग 30,000 एकड़ क्षेत्र में फैला हुआ है और इसमें 5 गीगावाट से अधिक बिजली उत्पादन की क्षमता है।\r\n\r\nयह परियोजना भारत के “ग्रीन एनर्जी मिशन 2030” का हिस्सा है, जिसका उद्देश्य जीवाश्म ईंधनों पर निर्भरता कम करना और पर्यावरण प्रदूषण को घटाना है।\r\n\r\nअधिकारियों के अनुसार, इस पार्क में नवीनतम सौर पैनल तकनीक का उपयोग किया गया है, जो क्लाउड डेटा एनालिटिक्स और एआई मॉनिटरिंग सिस्टम के ज़रिए ऊर्जा उत्पादन की दक्षता को अधिकतम करेगा।\r\n\r\nविशेषज्ञों का मानना है कि यह परियोजना न केवल भारत की ऊर्जा सुरक्षा को मजबूत करेगी, बल्कि 10,000 से अधिक रोजगार अवसरों का सृजन भी करेगी।",
+      "category": "Technology",
+      "state": "Kerala",
+      "videoUrl": "",
+      "thumbnail": "https://res.cloudinary.com/diuimvolk/image/upload/v1761906002/breaking-news-thumbnails/xhpn1bi9lcfolaiwz57e.jpg",
+      "youtubeUrl": "https://www.youtube.com/watch?v=DjQ_ZMKUxuE",
+      "timestamp": "2025-10-31T10:20:02.369Z"
+    },
+    {
+      "id": 1761905824024,
+      "headline": "India Launches Nation’s First AI-Powered Weather Forecasting System",
+      "shortDescription": "India introduces its first artificial intelligence-driven weather prediction platform, promising faster and more accurate forecasts to help farmers and disaster management teams.",
+      "fullDescription": "मौसम सेवाओं के आधुनिकीकरण की दिशा में एक ऐतिहासिक कदम उठाते हुए भारत ने अपनी पहली एआई-संचालित मौसम पूर्वानुमान प्रणाली की शुरुआत की है, जो पूरे देश में अधिक सटीक और वास्तविक समय में मौसम की जानकारी प्रदान करेगी।\r\n\r\nयह नया प्लेटफ़ॉर्म भारत मौसम विज्ञान विभाग (IMD) और पृथ्वी विज्ञान मंत्रालय द्वारा संयुक्त रूप से विकसित किया गया है। यह प्रणाली मशीन लर्निंग एल्गोरिदम, सैटेलाइट चित्रों और बिग डेटा एनालिटिक्स का उपयोग करके स्थानीय स्तर पर मौसम पूर्वानुमान प्रदान करती है, जिससे किसानों और आपदा प्रबंधन एजेंसियों को विशेष लाभ मिलेगा।\r\n\r\nअधिकारियों के अनुसार, इस एआई मॉडल को दशकों के ऐतिहासिक जलवायु डेटा और हाल के सैटेलाइट अवलोकनों पर प्रशिक्षित किया गया है, जिससे यह तापमान, वर्षा, आर्द्रता और चरम मौसम की घटनाओं की अधिक सटीक भविष्यवाणी करने में सक्षम हुआ है। महाराष्ट्र और तमिलनाडु में शुरुआती परीक्षणों में वर्षा पूर्वानुमान की सटीकता में 20% सुधार देखा गया है।\r\n\r\nभारत मौसम विज्ञान विभाग के महानिदेशक डॉ. आर. एम. शर्मा ने कहा, “कृत्रिम बुद्धिमत्ता को शामिल करके हम न केवल पूर्वानुमान की सटीकता बढ़ा रहे हैं, बल्कि यह भी सुनिश्चित कर रहे हैं कि मौसम की जानकारी ग्रामीण समुदायों तक तेजी से पहुँचे।”\r\n\r\nयह प्रणाली अधिकारियों को बाढ़, चक्रवात और सूखे जैसी प्राकृतिक आपदाओं से निपटने की तैयारी में भी मदद करेगी। किसान मोबाइल एप्लिकेशन और एसएमएस के माध्यम से पूर्वानुमान अलर्ट प्राप्त कर सकेंगे, जिससे वे बुआई और सिंचाई के संबंध में समय पर निर्णय ले पाएंगे।\r\n\r\nविशेषज्ञों का मानना है कि यह पहल भारत की जलवायु अनुकूलन रणनीति में एक महत्वपूर्ण मोड़ साबित होगी और देश की सतत विकास के लिए एआई उपयोग की व्यापक दृष्टि के अनुरूप है।\r\n\r\nसरकार का लक्ष्य है कि इस प्रणाली को 2026 के मध्य तक पूरे देश में लागू किया जाए और इसे कृषि, परिवहन तथा ऊर्जा जैसे क्षेत्रों से जोड़ा जाए ताकि पूर्वानुमान आधारित योजना और संसाधन प्रबंधन को सशक्त बनाया जा सके।",
+      "category": "India",
+      "state": "Chandigarh",
+      "videoUrl": "",
+      "thumbnail": "https://res.cloudinary.com/diuimvolk/image/upload/v1761905823/breaking-news-thumbnails/kbvpc4lfuts6npje5fmg.jpg",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-zviWXWwTmA",
+      "timestamp": "2025-10-31T10:17:04.024Z"
+    },
+    {
+      "id": 1756895668331,
+      "headline": "\"Rebuke To Trump\": What US Media Reported On PM Modi, Putin Meeting",
+      "shortDescription": "PM Modi and Putin met for the first time after the US imposed tariffs on India and shared bonhomie with handshakes, hugs, and long talks.",
+      "fullDescription": "\"Rebuke To Trump\": What US Media Reported On PM Modi, Putin MeetingPM Modi and Putin met for the first time after the US imposed tariffs on India and shared bonhomie with handshakes, hugs, and long talks.\r\nEdited by:\r\nManjiri Chitre\r\nWorld News\r\nSep 02, 2025 14:20 pm IST\r\nPublished On\r\nSep 02, 2025 14:14 pm IST\r\nLast Updated On\r\nSep 02, 2025 14:20 pm IST\r\nRead Time:\r\n2 mins\r\nShare\r\nTwitterWhatsAppFacebookRedditEmail\r\n\"Rebuke To Trump\": What US Media Reported On PM Modi, Putin Meeting\r\nUS has imposed 50 per cent tariffs on India over its Russian oil imports.\r\n\r\nShow\r\nQuick ReadSummary is AI-generated, newsroom-reviewed\r\nDid our AI summary help?\r\nLet us know.\r\nSwitch To Beeps Mode\r\nThe two-day Shanghai Cooperation Organisation (SCO) in China became a stage for Prime Minister Narendra Modi and Russian President Vladimir Putin to showcase their unity amid US President Donald Trump's high tariffs on India over its Russian oil imports. The two leaders met for the first time after the tariff imposition and shared bonhomie with handshakes, hugs, and long talks. They even travelled together from the Summit venue to their bilateral meeting hall in the same car - for which Putin reportedly waited about 10 minutes for PM Modi.\r\n\r\nMany pictures and videos of PM Modi and Putin walking hand-in-hand went viral. Another video showed the two leaders and Chinese President Xi Jinping sharing a lighter moment with smiles and handshakes. This show of friendship indicated that India would not ruin its ties with Russia despite the US threats.\r\n\r\nThe powerful photos of the two leaders, even with Chinese President Xi Jinping, made headlines in the US media - with The New York Times noting how India's \"risk-averse bureaucracy\" would have usually avoided such an obvious display of warmth with China and Russia to avoid irking Washington. In an article on the SCO Summit, it said that India is left with \"little incentive\" to \"pull itself back\" due to the sweeping tariffs. The NYT, in its report, also said PM Modi's social media posts with the Russian and Chinese leaders reflected how its \"juggling act has been upended\".\r\n\r\n\"Rebuke To Trump\": What US Media Reported On PM Modi, Putin MeetingPM Modi and Putin met for the first time after the US imposed tariffs on India and shared bonhomie with handshakes, hugs, and long talks.\r\nEdited by:\r\nManjiri Chitre\r\nWorld News\r\nSep 02, 2025 14:20 pm IST\r\nPublished On\r\nSep 02, 2025 14:14 pm IST\r\nLast Updated On\r\nSep 02, 2025 14:20 pm IST\r\nRead Time:\r\n2 mins\r\nShare\r\nTwitterWhatsAppFacebookRedditEmail\r\n\"Rebuke To Trump\": What US Media Reported On PM Modi, Putin Meeting\r\nUS has imposed 50 per cent tariffs on India over its Russian oil imports.\r\n\r\nShow\r\nQuick ReadSummary is AI-generated, newsroom-reviewed\r\nDid our AI summary help?\r\nLet us know.\r\nSwitch To Beeps Mode\r\nThe two-day Shanghai Cooperation Organisation (SCO) in China became a stage for Prime Minister Narendra Modi and Russian President Vladimir Putin to showcase their unity amid US President Donald Trump's high tariffs on India over its Russian oil imports. The two leaders met for the first time after the tariff imposition and shared bonhomie with handshakes, hugs, and long talks. They even travelled together from the Summit venue to their bilateral meeting hall in the same car - for which Putin reportedly waited about 10 minutes for PM Modi.\r\n\r\nMany pictures and videos of PM Modi and Putin walking hand-in-hand went viral. Another video showed the two leaders and Chinese President Xi Jinping sharing a lighter moment with smiles and handshakes. This show of friendship indicated that India would not ruin its ties with Russia despite the US threats.\r\n\r\n\r\n\r\nThe powerful photos of the two leaders, even with Chinese President Xi Jinping, made headlines in the US media - with The New York Times noting how India's \"risk-averse bureaucracy\" would have usually avoided such an obvious display of warmth with China and Russia to avoid irking Washington. In an article on the SCO Summit, it said that India is left with \"little incentive\" to \"pull itself back\" due to the sweeping tariffs. The NYT, in its report, also said PM Modi's social media posts with the Russian and Chinese leaders reflected how its \"juggling act has been upended\".\r\n\r\n\r\n\r\nThe NYT described the photo of PM Modi, Xi Jinping, and Putin holding hands as a \"smiling manifestation of a troika that Moscow had recently said it hoped to revive\".\r\n\r\nNBC News reported that PM Modi's closeness with the two leaders could be seen as a \"rebuke\" to Trump.\r\n\r\nCNN, which headlined its report 'Xi and Modi talk friendship in a 'chaotic' world as Trump's tariffs bite', said that Trump's tariffs have threatened \"years of efforts from US diplomats to deepen ties with the country as a key counterweight to a rising and increasingly assertive China.\" It added that the positive signals and warmth between the three countries will be closely watched by the Trump administration.\r\n\r\nAssociated Press said that Trump's tariffs on India have pushed New Delhi closer to China and Russia.",
+      "state": "Delhi",
+      "videoUrl": "https://res.cloudinary.com/diuimvolk/video/upload/v1756895666/breaking-news/qa6gbwz0qagsi3jy3v81.mp4",
+      "thumbnail": "https://res.cloudinary.com/diuimvolk/image/upload/v1756895667/breaking-news-thumbnails/yh1fuyyoylpwmoklzrbb.webp",
+      "youtubeUrl": "https://youtu.be/-1MSM4WUV8M?si=AReWoM-3anc0vz23",
+      "timestamp": "2025-09-03T10:34:28.331Z"
+    },
+    {
+      "id": 1756895395213,
+      "headline": "Test Fixed Validation",
+      "shortDescription": "Test description",
+      "fullDescription": "Full test description",
+      "state": "Delhi",
+      "videoUrl": "",
+      "thumbnail": "",
+      "youtubeUrl": "",
+      "timestamp": "2025-09-03T10:29:55.213Z"
+    },
+    {
+      "id": 1756895060207,
+      "headline": "Test Breaking News",
+      "shortDescription": "Test description",
+      "fullDescription": "Full test description",
+      "state": "Delhi",
+      "videoUrl": "",
+      "thumbnail": "",
+      "youtubeUrl": "",
+      "timestamp": "2025-09-03T10:24:20.207Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Delhi"
+    },
+    {
+      "id": 2,
+      "name": "Maharashtra"
+    },
+    {
+      "id": 3,
+      "name": "Uttar Pradesh"
+    }
+  ],
+  "news": [
+    {
+      "id": 1756886919763,
+      "title": "Investigative Report Details “Meltdown” of Russia’s Wagner Group in Mali",
+      "content": "Charles Cater, Director of Investigations at The Sentry, said: “The Wagner Group’s intervention in Mali has been a failure. Heavy-handed and poorly informed counter-terrorism operations have strengthened alliances among armed groups challenging the state, caused substantial battlefield losses for Wagner, and resulted in higher civilian casualties. Wagner’s presence has also increased political fragmentation and tensions within the junta that hired them, while coming at an unsustainably high economic cost. Ultimately, Wagner’s deployment has not served the interests of the people of Mali, the military government, or even the mercenary group itself.”\r\n\r\nOliver Windridge, Senior Advisor for UK and EU at The Sentry, said: “So far, the European Union and its member states have been reacting with alarm to the specter of Russia’s encroachment into the Sahel and other African countries. But the European Union may be operating on an outdated understanding of Wagner’s strength and tactics. As the cracks in Wagner’s operations have been revealed, alternative options may also be emerging for Brussels, London, and Washington to exert influence with Sahelian leaders toward better outcomes for their countries.”\r\n\r\nKey report insights:\r\n\r\nDespite the Wagner Group possessing a reputation for being battle-ready and claiming occasional public triumphs in Mali—and ultimately declaring that it had accomplished its mission—its strategy has been plagued by a series of\r\nWagner forces have been unable to take control of areas in the north and center of the country where armed terrorist and separatist groups are challenging the authority of the Malian state.\r\nFaced with challenges such as insufficient air support, a lack of trust, and a lack of reliable information from informants, the Wagner Group has become more reactive and violent.\r\nWagner’s playbook in Mali has not only affected the civilian population; it has also helped perpetuate insecurity and has paved the way for the fragmentation of the Malian state. Wagner fighters have created chaos and fear within the Malian military hierarchy, forcing the Forces Armées Maliennes (Malian Armed Forces, or FAMA) to remain silent in cases of civilian abuse. In addition, the lack of order and communication within the chain of command has led to the progressive deterioration of the FAMA’s ranks.\r\nAt the outset of its Malian venture, Wagner was seeking to secure mining concessions that would likely replicate the group’s self-funding arrangements in other countries. However, the Malian junta appears unwilling to allow Wagner to control the mining sector, and Wagner’s forays into that sector have thus far been limited.\r\nAbuses against the Malian armed forces by Wagner troops have increased, as have complaints from Malian soldiers.\r\nWithin the Malian military junta itself, the varying degrees of partnership with Russian actors are contributing to a shift in power relations in Bamako, as Malian leaders regard one another with suspicion.\r\nKey recommendations in the report:\r\n\r\nThe Office of the Prosecutor at the International Criminal Court (ICC) should open an investigation into war crimes perpetrated by Wagner troops in Mali and prosecute those responsible for human rights abuses. Alternatively, the United Nations Security Council should refer Wagner abuses in Mali to the Office of the Prosecutor at the ICC.\r\nThe government of Mali should take steps toward criminal accountability and reparations for the victims of massacres such as Moura, as well as for the abuses against and displacement of civilian populations following attacks by the Wagner Group in the north and west of the country.\r\nThe EU, the US, the UK, Canada, and Australia should investigate and, if appropriate, designate for sanctions the network of individuals and entities in Sadio Camara’s inner circle who enable, support, or benefit from Wagner’s presence in the country, as well as those involved in corruption and human rights abuses. They should coordinate sanctions to increase their impact.\r\nInternational mining companies operating in Mali and foreign refineries processing Malian gold should conduct comprehensive audits of their operations to ensure that they are not conducting business with sanctioned Wagner Group entities or individuals, such as Ivan Maslov.\r\nThe Algerian government should facilitate renewed negotiations on a peace agreement between Bamako and the northern rebel groups. As the political and security landscape has changed since the 2015 agreement, which was facilitated by Algeria, including as a result of the withdrawal of the UN peacekeeping operation MINUSMA, new terms will need to be agreed.",
+      "category": "Politics",
+      "imageUrl": "https://res.cloudinary.com/diuimvolk/image/upload/v1756886919/news/nsluhbfdzjiee4kiyboe.png",
+      "timestamp": "2025-09-03T08:08:39.763Z"
+    },
+    {
+      "id": 1761906411959,
+      "title": "टाटा ग्रुप ने लॉन्च किया ‘टाटा न्यूरा’ – एआई आधारित बिजनेस प्लेटफॉर्म",
+      "content": "भारत के सबसे बड़े औद्योगिक समूहों में से एक टाटा ग्रुप ने अपना नया एआई-संचालित बिजनेस प्लेटफॉर्म “टाटा न्यूरा” लॉन्च किया है। यह प्लेटफॉर्म छोटे और मध्यम व्यवसायों (SMEs) को डिजिटल ट्रांसफॉर्मेशन, सप्लाई चेन मैनेजमेंट और ग्राहक डेटा एनालिटिक्स जैसी सेवाएं प्रदान करेगा।\r\nकंपनी के अनुसार, इस प्लेटफॉर्म का उद्देश्य भारतीय उद्यमों को डिजिटल रूप से आत्मनिर्भर बनाना और उन्हें वैश्विक बाजार में प्रतिस्पर्धी बनाना है।\r\nविशेषज्ञों का मानना है कि यह कदम भारत के डिजिटल इंडिया मिशन को और अधिक सशक्त करेगा।",
+      "category": "Business",
+      "imageUrl": "https://res.cloudinary.com/diuimvolk/image/upload/v1761906411/news/zkd6k3nbnfa8ymylhggs.jpg",
+      "timestamp": "2025-10-31T10:26:51.959Z"
+    },
+    {
+      "id": 1761906467960,
+      "title": "Apple Expands Manufacturing Operations in India",
+      "content": "In a move that strengthens India’s position as a global manufacturing hub, Apple Inc. has revealed plans to expand its assembly operations across Tamil Nadu and Karnataka.\r\nThe company will partner with Foxconn and Pegatron to scale up local production, creating nearly 50,000 new jobs.\r\nAnalysts suggest this expansion will help Apple reduce its dependency on China and benefit from India’s “Make in India” initiative.\r\nGovernment officials welcomed the decision, calling it a major boost to India’s high-tech manufacturing sector and export capacity.",
+      "category": "Business",
+      "imageUrl": "",
+      "timestamp": "2025-10-31T10:27:47.960Z"
+    },
+    {
+      "id": 1761906560978,
+      "title": "भारत ने पाकिस्तान को हराकर जीता एशिया कप 2025 का खिताब",
+      "content": "दुबई में खेले गए एशिया कप 2025 के फाइनल मुकाबले में भारत ने पाकिस्तान को शानदार प्रदर्शन करते हुए 6 विकेट से हराकर एक बार फिर महाद्वीपीय चैंपियन का ताज हासिल किया।\r\n\r\nपाकिस्तान ने पहले बल्लेबाजी करते हुए 50 ओवर में 265 रन बनाए। जवाब में भारतीय टीम ने विराट कोहली (102 रन) और शुभमन गिल (89 रन) की बेहतरीन साझेदारी की बदौलत 48.3 ओवर में लक्ष्य हासिल कर लिया।\r\n\r\nभारतीय कप्तान रोहित शर्मा ने कहा, “यह जीत पूरे देश के लिए गर्व का क्षण है। टीम ने एकजुट होकर बेहतरीन क्रिकेट खेला।”\r\nइस जीत के साथ भारत ने एशिया कप खिताब आठवीं बार अपने नाम किया और अंतरराष्ट्रीय क्रिकेट में अपनी वर्चस्वता फिर साबित की।",
+      "category": "Sports",
+      "imageUrl": "",
+      "timestamp": "2025-10-31T10:29:20.978Z"
+    }
+  ],
+  "activities": [
+    {
+      "id": 1761906560982,
+      "type": "news",
+      "title": "New article published: \"भारत ने पाकिस्तान को हराकर जीता एशिया कप 2025 का ख...\"",
+      "user": "Admin User",
+      "status": "published",
+      "timestamp": "2025-10-31T10:29:20.982Z"
+    },
+    {
+      "id": 1761906467962,
+      "type": "news",
+      "title": "New article published: \"Apple Expands Manufacturing Operations in India\"",
+      "user": "Admin User",
+      "status": "published",
+      "timestamp": "2025-10-31T10:27:47.962Z"
+    },
+    {
+      "id": 1761906411965,
+      "type": "news",
+      "title": "New article published: \"टाटा ग्रुप ने लॉन्च किया ‘टाटा न्यूरा’ – एआई आधारि...\"",
+      "user": "Admin User",
+      "status": "published",
+      "timestamp": "2025-10-31T10:26:51.965Z"
+    },
+    {
+      "id": 1761905600290,
+      "type": "featured-story",
+      "title": "New featured story published: \"India Launches Nation’s First AI-Powered Weather F...\"",
+      "user": "Admin User",
+      "status": "published",
+      "timestamp": "2025-10-31T10:13:20.290Z"
+    },
+    {
+      "id": 1761905321963,
+      "type": "featured-story",
+      "title": "Featured story deleted: \"ljkhkhkhklh\"",
+      "user": "Admin User",
+      "status": "deleted",
+      "timestamp": "2025-10-31T10:08:41.963Z"
+    },
+    {
+      "id": 1761905265083,
+      "type": "news",
+      "title": "Article deleted: \"yttyh\"",
+      "user": "Admin User",
+      "status": "deleted",
+      "timestamp": "2025-10-31T10:07:45.083Z"
+    },
+    {
+      "id": 1761905261894,
+      "type": "news",
+      "title": "Article deleted: \"Stock market\"",
+      "user": "Admin User",
+      "status": "deleted",
+      "timestamp": "2025-10-31T10:07:41.894Z"
+    },
+    {
+      "id": 1761901374361,
+      "type": "featured-story",
+      "title": "New featured story published: \"ljkhkhkhklh\"",
+      "user": "Admin User",
+      "status": "published",
+      "timestamp": "2025-10-31T09:02:54.361Z"
+    },
+    {
+      "id": 1761895165790,
+      "type": "news",
+      "title": "Article updated: \"Stock market\"",
+      "user": "Admin User",
+      "status": "updated",
+      "timestamp": "2025-10-31T07:19:25.790Z"
+    },
+    {
+      "id": 1761895117003,
+      "type": "news",
+      "title": "Article deleted: \"dcdcddcs\"",
+      "user": "Admin User",
+      "status": "deleted",
+      "timestamp": "2025-10-31T07:18:37.003Z"
+    },
+    {
+      "id": 1761895005424,
+      "type": "news",
+      "title": "Article deleted: \"cghnfgn\"",
+      "user": "Admin User",
+      "status": "deleted",
+      "timestamp": "2025-10-31T07:16:45.424Z"
+    },
+    {
+      "id": 1761829165485,
+      "type": "news",
+      "title": "New article published: \"cghnfgn\"",
+      "user": "Admin User",
+      "status": "published",
+      "timestamp": "2025-10-30T12:59:25.485Z"
+    },
+    {
+      "id": 1761821474814,
+      "type": "news",
+      "title": "New article published: \"dcdcddcs\"",
+      "user": "Admin User",
+      "status": "published",
+      "timestamp": "2025-10-30T10:51:14.814Z"
+    },
+    {
+      "id": 1761817052665,
+      "type": "news",
+      "title": "New article published: \"yttyh\"",
+      "user": "Admin User",
+      "status": "published",
+      "timestamp": "2025-10-30T09:37:32.665Z"
+    },
+    {
+      "id": 1761816785264,
+      "type": "news",
+      "title": "New article published: \"fhjmhmj\"",
+      "user": "Admin User",
+      "status": "published",
+      "timestamp": "2025-10-30T09:33:05.264Z"
+    },
+    {
+      "id": 1757062758757,
+      "type": "news",
+      "title": "Article deleted: \"Sports Update: Cricket World Cup Final\"",
+      "user": "Admin User",
+      "status": "deleted",
+      "timestamp": "2025-09-05T08:59:18.757Z"
+    },
+    {
+      "id": 1757062755978,
+      "type": "news",
+      "title": "Article deleted: \"Breaking: Major Technology Breakthrough in Quantum...\"",
+      "user": "Admin User",
+      "status": "deleted",
+      "timestamp": "2025-09-05T08:59:15.978Z"
+    },
+    {
+      "id": 1756898660217,
+      "type": "featured-story",
+      "title": "New featured story published: \"The Stunning Transformation of Hailey Bieber — Her...\"",
+      "user": "Admin User",
+      "status": "published",
+      "timestamp": "2025-09-03T11:24:20.217Z"
+    },
+    {
+      "id": 1756896370421,
+      "type": "featured-story",
+      "title": "New featured story published: \"Health Revolution: New Medical Breakthrough\"",
+      "user": "Admin User",
+      "status": "published",
+      "timestamp": "2025-09-03T10:46:10.421Z"
+    },
+    {
+      "id": 1756896300230,
+      "type": "featured-story",
+      "title": "New featured story published: \"Breaking: New Technology Revolution\"",
+      "user": "Admin User",
+      "status": "published",
+      "timestamp": "2025-09-03T10:45:00.230Z"
+    },
+    {
+      "id": 1756893562585,
+      "type": "news",
+      "title": "New article published: \"Sports Update: Cricket World Cup Final\"",
+      "user": "Admin User",
+      "status": "published",
+      "timestamp": "2025-09-03T09:59:22.585Z"
+    },
+    {
+      "id": 1756893529389,
+      "type": "news",
+      "title": "Article updated: \"Breaking: Major Technology Breakthrough in Quantum...\"",
+      "user": "Admin User",
+      "status": "updated",
+      "timestamp": "2025-09-03T09:58:49.389Z"
+    },
+    {
+      "id": 1756893506925,
+      "type": "news",
+      "title": "New article published: \"Breaking: New Technology Breakthrough\"",
+      "user": "Admin User",
+      "status": "published",
+      "timestamp": "2025-09-03T09:58:26.925Z"
+    }
+  ],
+  "featuredStories": [
+    {
+      "id": 1756896300230,
+      "title": "Breaking: New Technology Revolution",
+      "description": "A groundbreaking innovation is changing the tech landscape forever",
+      "content": "Full story about the revolutionary technology that is set to transform industries worldwide. This innovation promises to deliver unprecedented capabilities and efficiency.",
+      "category": "Technology",
+      "state": "Delhi",
+      "excerpt": "Revolutionary tech innovation transforms industries",
+      "imageUrl": "",
+      "priority": 1,
+      "views": "0",
+      "timestamp": "2025-09-03T10:45:00.230Z"
+    },
+    {
+      "id": 1756896370420,
+      "title": "Health Revolution: New Medical Breakthrough",
+      "description": "Scientists discover a revolutionary treatment that could change healthcare forever",
+      "content": "Medical researchers have announced a groundbreaking discovery that promises to revolutionize treatment approaches for various conditions.",
+      "category": "Health",
+      "state": "Mumbai",
+      "excerpt": "Medical breakthrough promises healthcare revolution",
+      "imageUrl": "",
+      "priority": 2,
+      "views": "0",
+      "timestamp": "2025-09-03T10:46:10.420Z"
+    },
+    {
+      "id": 1756898660213,
+      "title": "The Stunning Transformation of Hailey Bieber — Her Life, Career, and Love Story",
+      "description": "The Stunning Transformation of Hailey Bieber — Her Life, Career, and Love Story",
+      "content": "In 2009, actor Stephen Baldwin introduced his star-struck daughter, Hailey, to Justin Bieber. That awkward 13-year-old blossomed into a supermodel and went on to marry the Canadian pop star, and have his child. She also founded Rhode Skincare, which she sold for a cool billion dollars! So, join us for the stunning transformation of Hailey Bieber: her life, career, and love story…\r\n\r\nHailey Bieber was born Hailey Rhode Baldwin on November 22nd, 1996, in Tucson, Arizona. She was born into semi-Hollywood royalty as her father, Stephen Baldwin, is the youngest of the famous Baldwin brothers actors — which includes her uncles Alec, William, and Daniel.\r\n\r\nHer mother is graphic designer Kennya Deodat, whose grandfather was the famous Brazilian musician Eumir Deodato. Hailey has a sister, Alaia, who’s also a model. Stephen and Kennya must have known their baby daughter was going to be a star, as they named her after Halley’s comet!\r\n\r\nBouncing Off the Walls\r\n\r\nStephen and Kennya had their hands full with little Hailey, as she literally couldn't sit still for two seconds. In a 2018 interview with _The Times_, Stephen revealed that she was a bit rambunctious in her youth, and was \"all over the place and bouncing off the walls\" because she was \r\ndiagnosed with \"really bad\" attention-deficit disorder.\r\n\r\nDesperate to channel that insane energy, they stuck her in ballet classes when she was four. For 12 years, Hailey trained five days a week, with stereotypically strict Russian teachers.\r\n\r\nIn 2005, nine-year-old Hailey appeared with her famous father in the religious TV special, _Livin’ It: Unusual Suspects_. Four years later, Hailey and Uncle Alec introduced the Jonas Brothers on _Saturday Night Live_. Backstage, and immortalised on video, her dad introduces 15-year-old pop singer Justin Bieber to his daughter.\r\n\r\nLooking nervous and uncomfortable, 13-year-old Hailey shook Justin’s hand. Justin couldn’t have guessed that they would end up as a Hollywood power couple, but maybe Hailey could, as some fans 'beliebe' she became obsessed with JB.",
+      "category": "Lifestyle",
+      "state": "",
+      "excerpt": "The Stunning Transformation of Hailey Bieber — Her Life, Career, and Love Story",
+      "imageUrl": "https://res.cloudinary.com/diuimvolk/image/upload/v1756898659/featured-stories/auqswnirdthvnvxabbqg.avif",
+      "priority": 2,
+      "views": "0",
+      "timestamp": "2025-09-03T11:24:20.213Z"
+    },
+    {
+      "id": 1761905600284,
+      "title": "India Launches Nation’s First AI-Powered Weather Forecasting System",
+      "description": "India introduces its first artificial intelligence-driven weather prediction platform, promising faster and more accurate forecasts to help farmers and disaster management teams.",
+      "content": "In a groundbreaking move toward modernizing its meteorological services, India has launched its first AI-powered weather forecasting system, designed to deliver more accurate, real-time weather updates across the nation.\r\n\r\nThe new platform, developed jointly by the India Meteorological Department (IMD) and the Ministry of Earth Sciences, leverages machine learning algorithms, satellite imagery, and big data analytics to provide hyperlocal forecasts, especially benefiting farmers and disaster management agencies.\r\n\r\nAccording to officials, the AI model has been trained on decades of historical climate data and recent satellite observations, enabling it to predict temperature, rainfall, humidity, and extreme weather events with improved precision. Early trials across Maharashtra and Tamil Nadu showed a 20% improvement in rainfall forecast accuracy compared to traditional methods.\r\n\r\n“By integrating artificial intelligence, we’re not only improving forecast accuracy but also ensuring that weather information reaches rural communities faster,” said Dr. R. M. Sharma, Director General of IMD.\r\n\r\nThe system will also assist authorities in planning responses to natural disasters such as floods, cyclones, and droughts. Farmers will receive forecast alerts through mobile applications and SMS, helping them make timely decisions about sowing and irrigation.\r\n\r\nExperts believe this initiative will mark a turning point in India’s climate adaptation strategy, aligning with the country’s broader vision of using AI for sustainable development.\r\n\r\nThe government plans to expand the system nationwide by mid-2026 and integrate it with agricultural, transportation, and energy sectors for predictive planning and resource management.",
+      "category": "India",
+      "state": "",
+      "excerpt": "India’s new AI-powered weather forecasting system combines satellite data and machine learning models to improve rainfall predictions and reduce disaster risks across the country.",
+      "imageUrl": "https://res.cloudinary.com/diuimvolk/image/upload/v1761905600/featured-stories/ohvogtgljazmgtj5z8bw.jpg",
+      "priority": 1,
+      "views": "0",
+      "timestamp": "2025-10-31T10:13:20.284Z"
+    }
+  ],
+  "ads": [
+    {
+      "id": 1761909698939,
+      "title": "344443",
+      "type": "",
+      "location": "",
+      "desc": "",
+      "startDate": "",
+      "endDate": "",
+      "budget": "",
+      "status": "",
+      "url": "https://cdn-imgix.headout.com/tour/7064/TOUR-IMAGE/b2c74200-8da7-439a-95b6-9cad1aa18742-4445-dubai-img-worlds-of-adventure-tickets-02.jpeg?auto=format&w=600&q=90&fit=clip",
+      "image": "https://cdn-imgix.headout.com/tour/7064/TOUR-IMAGE/b2c74200-8da7-439a-95b6-9cad1aa18742-4445-dubai-img-worlds-of-adventure-tickets-02.jpeg?auto=format&w=600&q=90&fit=clip",
+      "createdAt": "2025-10-31T11:49:19.592Z"
+    },
+    {
+      "id": 1761911359592,
+      "title": "44",
+      "type": "",
+      "location": "",
+      "desc": "",
+      "startDate": "",
+      "endDate": "",
+      "budget": "",
+      "status": "",
+      "url": "https://cdn-imgix.headout.com/tour/7064/TOUR-IMAGE/b2c74200-8da7-439a-95b6-9cad1aa18742-4445-dubai-img-worlds-of-adventure-tickets-02.jpeg?auto=format&w=600&q=90&fit=clip",
+      "image": "https://cdn-imgix.headout.com/tour/7064/TOUR-IMAGE/b2c74200-8da7-439a-95b6-9cad1aa18742-4445-dubai-img-worlds-of-adventure-tickets-02.jpeg?auto=format&w=600&q=90&fit=clip",
+      "createdAt": "2025-10-31T11:49:19.592Z"
+    },
+    {
+      "id": 1761911456899,
+      "title": "sfsdf",
+      "type": "side-banner",
+      "location": "right-sidebar",
+      "startDate": "2025-10-23",
+      "endDate": "2025-10-02",
+      "budget": "34533.98",
+      "status": "active",
+      "image": "",
+      "createdAt": "2025-10-31T11:50:56.899Z"
+    },
+    {
+      "id": 1761911574782,
+      "title": "ewr",
+      "type": "side-banner",
+      "location": "right-sidebar",
+      "startDate": "2025-10-10",
+      "endDate": "2025-10-04",
+      "budget": "",
+      "status": "active",
+      "image": "",
+      "createdAt": "2025-10-31T11:52:54.782Z"
+    }
+  ]
+}
